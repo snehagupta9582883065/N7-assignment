@@ -1,0 +1,32 @@
+{
+  "index.js -> ../components/layout/Footer": {
+    "id": "index.js -> ../components/layout/Footer",
+    "files": [
+      "static/chunks/src_components_layout_Footer_js.js"
+    ]
+  },
+  "index.js -> ../components/sections/CTA": {
+    "id": "index.js -> ../components/sections/CTA",
+    "files": [
+      "static/chunks/src_components_sections_CTA_js.js"
+    ]
+  },
+  "index.js -> ../components/sections/Insights": {
+    "id": "index.js -> ../components/sections/Insights",
+    "files": [
+      "static/chunks/src_components_sections_Insights_js.js"
+    ]
+  },
+  "index.js -> ../components/sections/MobileShowcase": {
+    "id": "index.js -> ../components/sections/MobileShowcase",
+    "files": [
+      "static/chunks/src_components_sections_MobileShowcase_js.js"
+    ]
+  },
+  "index.js -> ../components/sections/PaperlessCTA": {
+    "id": "index.js -> ../components/sections/PaperlessCTA",
+    "files": [
+      "static/chunks/src_components_sections_PaperlessCTA_js.js"
+    ]
+  }
+}
